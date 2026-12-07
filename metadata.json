@@ -1,0 +1,6 @@
+{
+  "name": "Honest Hotel N Resort",
+  "description": "Where Comfort Meets Exceptional Hospitality. Luxury rooms, Assamese & multi-cuisine dining, and bespoke banquet events in Langhin, Assam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
